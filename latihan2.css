@@ -1,0 +1,58 @@
+body {
+    background: radial-gradient(circle,rgba(197, 139, 255, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+#itemForm {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#itemInput {
+    max-width: 100%;
+    padding: 10px;
+    border: 2px solid lightgray;
+    outline: none;
+}
+
+#itemInput:focus {
+      border-color: blue
+    }
+
+button {
+    color: white;
+    background-color: darkblue;
+}
+
+button:hover {
+    background-color: lightblue;
+    cursor: pointer;
+}
+
+#errorMessage {
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+    display: block;
+}
+
+#daftar {
+    list-style-type: none;
+    margin-bottom: 8px;
+    color: darkgrey;
+}
+
+.invalid {
+    border-color: red;
+}
+
+.valid {
+    border-color: green;
+}
